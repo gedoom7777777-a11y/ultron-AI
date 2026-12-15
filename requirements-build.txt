@@ -1,0 +1,11 @@
+google-genai
+ollama
+faster-whisper
+sounddevice
+scipy
+pyttsx3
+pyautogui
+pycaw
+comtypes
+requests
+pyinstaller
